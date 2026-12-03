@@ -8,7 +8,7 @@ A responsive personal portfolio website showcasing my skills, projects, certific
  
 Check out the live portfolio website:
  
-🔗 [Visit My Portfolio](http://sandeep_portfolio.in/)
+🔗 [Visit My Portfolio](https://sandeepkushwaha-portfolioo.netlify.app/)
  
 ---
  
