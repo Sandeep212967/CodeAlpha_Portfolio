@@ -12,7 +12,7 @@ Check out the live portfolio website:
  
 ---
  
-## 📌 About the Project
+# 📌 About the Project
  
 This portfolio is a single-page static website that presents who I am, what I know, and what I have built. It is designed to be clean, fast, and easy to navigate on both desktop and mobile devices.
  
